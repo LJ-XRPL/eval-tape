@@ -213,6 +213,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://huggingface.co/microsoft/CogACT-v2-RoboDojo"
     },
+    "hf:microsoft/CogACT2-LIBERO": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "microsoft",
+      "name": "CogACT2 LIBERO",
+      "open_closed": "closed",
+      "shipped_at": "2026-11-29T17:02:58.124953+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/microsoft/CogACT2-LIBERO"
+    },
     "hf:microsoft/CogACT2-RoboDojo": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2854,8 +2867,8 @@
     }
   },
   "posts_today": {
-    "count": 3,
-    "date": "2026-11-26"
+    "count": 1,
+    "date": "2026-11-29"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3627,6 +3640,7 @@
     "rss:amazon:the-amazon-bedrock-trusted-access-api",
     "hf:microsoft/CogACT2-RoboDojo",
     "hf:microsoft/CogACT2-RoboTwin-CleanRandom",
-    "hf:microsoft/CogACT2-RoboTwin-Clean"
+    "hf:microsoft/CogACT2-RoboTwin-Clean",
+    "hf:microsoft/CogACT2-LIBERO"
   ]
 }
