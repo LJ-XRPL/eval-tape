@@ -434,6 +434,32 @@
       "shipped_tweet_id": null,
       "source_url": "https://huggingface.co/microsoft/scFM-dataselection"
     },
+    "hf:microsoft/vermeer-L-CA": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "microsoft",
+      "name": "vermeer L CA",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-01T06:20:05.432579+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/microsoft/vermeer-L-CA"
+    },
+    "hf:microsoft/vermeer-L-esm6B-multiscale": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "microsoft",
+      "name": "vermeer L esm6B multiscale",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-01T06:20:02.025530+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale"
+    },
     "hf:mistralai/LIDstral-Arabic": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2894,7 +2920,7 @@
   },
   "posts_today": {
     "count": 2,
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3669,6 +3695,8 @@
     "hf:microsoft/CogACT2-RoboTwin-Clean",
     "hf:microsoft/CogACT2-LIBERO",
     "rss:google:we-re-rolling-out-a-new-model-training-control-for-search-services-history",
-    "hf:mistralai/mistral-multimodal-embed-1B"
+    "hf:mistralai/mistral-multimodal-embed-1B",
+    "hf:microsoft/vermeer-L-esm6B-multiscale",
+    "hf:microsoft/vermeer-L-CA"
   ]
 }
