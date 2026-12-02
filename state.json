@@ -44,6 +44,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
     },
+    "hf:google/cellgemma-e4b": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "gemma",
+      "name": "cellgemma e4b",
+      "open_closed": "open",
+      "shipped_at": "2026-12-02T03:14:57.675666+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/google/cellgemma-e4b"
+    },
     "hf:google/embeddinggemma-2": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -1695,6 +1708,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://www.anthropic.com/news/life-sciences-verification-program"
     },
+    "rss:gemma:cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "gemma",
+      "name": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "open_closed": "open",
+      "shipped_at": "2026-12-02T03:14:55.202683+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
     "rss:gemma:embeddinggemma-2-an-open-lightweight-multimodal-embedding-model": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2920,7 +2946,7 @@
   },
   "posts_today": {
     "count": 2,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3697,6 +3723,8 @@
     "rss:google:we-re-rolling-out-a-new-model-training-control-for-search-services-history",
     "hf:mistralai/mistral-multimodal-embed-1B",
     "hf:microsoft/vermeer-L-esm6B-multiscale",
-    "hf:microsoft/vermeer-L-CA"
+    "hf:microsoft/vermeer-L-CA",
+    "rss:gemma:cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "hf:google/cellgemma-e4b"
   ]
 }
