@@ -1916,6 +1916,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
     },
+    "rss:google:gemini-4-live": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "google",
+      "name": "Gemini 4 Live",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-03T02:49:29.180086+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
+    },
     "rss:google:gemini-4-neon": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2945,8 +2958,8 @@
     }
   },
   "posts_today": {
-    "count": 2,
-    "date": "2026-12-02"
+    "count": 1,
+    "date": "2026-12-03"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3725,6 +3738,7 @@
     "hf:microsoft/vermeer-L-esm6B-multiscale",
     "hf:microsoft/vermeer-L-CA",
     "rss:gemma:cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-    "hf:google/cellgemma-e4b"
+    "hf:google/cellgemma-e4b",
+    "rss:google:gemini-4-live"
   ]
 }
