@@ -1045,6 +1045,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/fix-evaluation-bias-to-unlock-better-models-on-amazon-bedrock/"
     },
+    "rss:amazon:foundation-first-an-agentic-approach-to-foundation-model-development": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "Foundation first: an agentic approach to foundation model development",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-07T22:19:57.685512+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/"
+    },
     "rss:amazon:govern-models-with-mlflow-and-amazon-sagemaker-ai-model-registry-sync-part-1": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -1512,6 +1525,19 @@
       "shipped_at": "2026-09-14T19:54:17.270331+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/the-generative-ai-customization-spectrum-from-prompt-engineering-to-custom-models-on-aws/"
+    },
+    "rss:amazon:training": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "training",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-07T22:19:54.390150+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
     },
     "rss:amazon:use-decision-models-with-amazon-bedrock-agentcore-evaluations": {
       "aa_model_id": null,
@@ -2985,7 +3011,7 @@
   },
   "posts_today": {
     "count": 2,
-    "date": "2026-12-04"
+    "date": "2026-12-07"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3767,6 +3793,8 @@
     "hf:google/cellgemma-e4b",
     "rss:google:gemini-4-live",
     "rss:google:mid-conversation-instructions-in-the-gemini-api",
-    "rss:google:gemini-holiday-trends"
+    "rss:google:gemini-holiday-trends",
+    "rss:amazon:training",
+    "rss:amazon:foundation-first-an-agentic-approach-to-foundation-model-development"
   ]
 }
