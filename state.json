@@ -83,6 +83,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://huggingface.co/google/gnm-v3"
     },
+    "hf:google/magenta-realtime-3": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "google",
+      "name": "magenta realtime 3",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-08T19:55:43.410042+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/google/magenta-realtime-3"
+    },
     "hf:google/tabfm-1.1.0-pytorch": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2800,6 +2813,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://openai.com/index/introducing-mentalhealthbench"
     },
+    "rss:openai:millennium-expands-access-to-openai-models-and-expertise": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "openai",
+      "name": "Millennium expands access to OpenAI models and expertise",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-08T19:55:40.222027+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://openai.com/index/millennium-expands-openai-access"
+    },
     "rss:openai:offering-zero-data-retention-for-frontier-models": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -3011,7 +3037,7 @@
   },
   "posts_today": {
     "count": 2,
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3795,6 +3821,8 @@
     "rss:google:mid-conversation-instructions-in-the-gemini-api",
     "rss:google:gemini-holiday-trends",
     "rss:amazon:training",
-    "rss:amazon:foundation-first-an-agentic-approach-to-foundation-model-development"
+    "rss:amazon:foundation-first-an-agentic-approach-to-foundation-model-development",
+    "rss:openai:millennium-expands-access-to-openai-models-and-expertise",
+    "hf:google/magenta-realtime-3"
   ]
 }
