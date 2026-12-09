@@ -1409,6 +1409,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/nvidia-nemotron-3-5-super-vl-is-now-available-in-amazon-sagemaker-jumpstart/"
     },
+    "rss:amazon:odyssey-s-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-09T04:28:07.357407+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+    },
     "rss:amazon:openai-models-on-amazon-bedrock-for-in-country-inferencing-in": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -3036,8 +3049,8 @@
     }
   },
   "posts_today": {
-    "count": 2,
-    "date": "2026-12-08"
+    "count": 1,
+    "date": "2026-12-09"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3823,6 +3836,7 @@
     "rss:amazon:training",
     "rss:amazon:foundation-first-an-agentic-approach-to-foundation-model-development",
     "rss:openai:millennium-expands-access-to-openai-models-and-expertise",
-    "hf:google/magenta-realtime-3"
+    "hf:google/magenta-realtime-3",
+    "rss:amazon:odyssey-s-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200"
   ]
 }
