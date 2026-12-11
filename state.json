@@ -369,6 +369,45 @@
       "shipped_tweet_id": null,
       "source_url": "https://huggingface.co/microsoft/bioemu2"
     },
+    "hf:microsoft/moge-2-vitb-normal": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "microsoft",
+      "name": "moge 2 vitb normal",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-11T15:58:48.976468+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/microsoft/moge-2-vitb-normal"
+    },
+    "hf:microsoft/moge-2-vitl-normal": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "microsoft",
+      "name": "moge 2 vitl normal",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-11T15:58:55.032321+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/microsoft/moge-2-vitl-normal"
+    },
+    "hf:microsoft/moge-2-vits-normal": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "microsoft",
+      "name": "moge 2 vits normal",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-11T15:58:52.000454+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/microsoft/moge-2-vits-normal"
+    },
     "hf:microsoft/rho-base": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -3049,8 +3088,8 @@
     }
   },
   "posts_today": {
-    "count": 1,
-    "date": "2026-12-09"
+    "count": 3,
+    "date": "2026-12-11"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3837,6 +3876,9 @@
     "rss:amazon:foundation-first-an-agentic-approach-to-foundation-model-development",
     "rss:openai:millennium-expands-access-to-openai-models-and-expertise",
     "hf:google/magenta-realtime-3",
-    "rss:amazon:odyssey-s-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200"
+    "rss:amazon:odyssey-s-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+    "hf:microsoft/moge-2-vitb-normal",
+    "hf:microsoft/moge-2-vits-normal",
+    "hf:microsoft/moge-2-vitl-normal"
   ]
 }
