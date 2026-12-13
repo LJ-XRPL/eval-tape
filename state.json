@@ -421,6 +421,32 @@
       "shipped_tweet_id": null,
       "source_url": "https://huggingface.co/microsoft/moge-2-vits-normal"
     },
+    "hf:microsoft/moge-3-vitg": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "microsoft",
+      "name": "moge 3 vitg",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-13T00:21:34.560130+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/microsoft/moge-3-vitg"
+    },
+    "hf:microsoft/moge-3-vitl": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "microsoft",
+      "name": "moge 3 vitl",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-13T00:21:37.587224+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/microsoft/moge-3-vitl"
+    },
     "hf:microsoft/rho-base": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -3127,8 +3153,8 @@
     }
   },
   "posts_today": {
-    "count": 3,
-    "date": "2026-12-12"
+    "count": 2,
+    "date": "2026-12-13"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3921,6 +3947,8 @@
     "hf:microsoft/moge-2-vitl-normal",
     "rss:openai:gpt-6-cyber-to-find-146-firefox-bugs",
     "rss:amazon:claude-managed-agents-for-amazon-bedrock",
-    "hf:microsoft/moge-2-vitl"
+    "hf:microsoft/moge-2-vitl",
+    "hf:microsoft/moge-3-vitg",
+    "hf:microsoft/moge-3-vitl"
   ]
 }
