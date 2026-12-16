@@ -1747,6 +1747,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://www.anthropic.com/claude-haiku-5-5"
     },
+    "rss:anthropic:claude-in-a-deceptive-recruitment-operation-fo": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "anthropic",
+      "name": "Claude in a deceptive recruitment operation fo",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-16T07:35:55.145829+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
     "rss:anthropic:claude-mythos-and-fable-5-1": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2059,6 +2072,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
     },
+    "rss:google:gemini-4-is-helping-scientists-accelerate-thei": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "google",
+      "name": "Gemini 4 is helping scientists accelerate thei",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-16T07:35:58.068563+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
     "rss:google:gemini-4-live": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2110,6 +2136,19 @@
       "shipped_at": "2026-11-19T00:37:55.871085+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+    },
+    "rss:google:gemini-decision-2": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "google",
+      "name": "Gemini Decision 2",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-16T07:36:00.959291+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
     },
     "rss:google:gemini-decisions-api": {
       "aa_model_id": null,
@@ -3153,8 +3192,8 @@
     }
   },
   "posts_today": {
-    "count": 2,
-    "date": "2026-12-13"
+    "count": 3,
+    "date": "2026-12-16"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3949,6 +3988,9 @@
     "rss:amazon:claude-managed-agents-for-amazon-bedrock",
     "hf:microsoft/moge-2-vitl",
     "hf:microsoft/moge-3-vitg",
-    "hf:microsoft/moge-3-vitl"
+    "hf:microsoft/moge-3-vitl",
+    "rss:anthropic:claude-in-a-deceptive-recruitment-operation-fo",
+    "rss:google:gemini-4-is-helping-scientists-accelerate-thei",
+    "rss:google:gemini-decision-2"
   ]
 }
