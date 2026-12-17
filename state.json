@@ -1695,6 +1695,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/use-prompt-caching-with-open-weight-models-on-amazon-bedrock/"
     },
+    "rss:anthropic:advancing-the-model-hardware-standard-with-arm": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "anthropic",
+      "name": "Advancing the Model Hardware Standard with Arm",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-17T00:41:34.920375+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
     "rss:anthropic:anthropic-launches-roadshow-for-proposed-initial-public-offering": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2215,6 +2228,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
     },
+    "rss:google:gemini-live-1-and-gemini-live-duplex-1": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "google",
+      "name": "Gemini Live 1 and Gemini Live Duplex 1",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-17T00:41:39.608060+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
     "rss:google:gemini-omni-1-1-flash-lets-you-build-with-more": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2253,6 +2279,19 @@
       "shipped_at": "2026-11-14T00:35:09.969377+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    },
+    "rss:google:gemini-titanium": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "google",
+      "name": "Gemini Titanium",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-17T00:41:37.262039+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     "rss:google:gemini-to-work-for-you": {
       "aa_model_id": null,
@@ -3193,7 +3232,7 @@
   },
   "posts_today": {
     "count": 3,
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -3991,6 +4030,9 @@
     "hf:microsoft/moge-3-vitl",
     "rss:anthropic:claude-in-a-deceptive-recruitment-operation-fo",
     "rss:google:gemini-4-is-helping-scientists-accelerate-thei",
-    "rss:google:gemini-decision-2"
+    "rss:google:gemini-decision-2",
+    "rss:anthropic:advancing-the-model-hardware-standard-with-arm",
+    "rss:google:gemini-titanium",
+    "rss:google:gemini-live-1-and-gemini-live-duplex-1"
   ]
 }
