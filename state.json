@@ -1695,6 +1695,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/use-prompt-caching-with-open-weight-models-on-amazon-bedrock/"
     },
+    "rss:amazon:where-to-split-large-models-across-gpu-nodes-part-1-training": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "Where to split large models across GPU nodes, Part 1: Training",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-18T01:52:59.299627+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"
+    },
     "rss:anthropic:advancing-the-model-hardware-standard-with-arm": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -1720,6 +1733,19 @@
       "shipped_at": "2026-11-11T00:08:37.386375+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://www.anthropic.com/news/roadshow-launch"
+    },
+    "rss:anthropic:claude-conjectures": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "anthropic",
+      "name": "Claude Conjectures",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-18T01:52:54.521211+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://www.anthropic.com/conjectures"
     },
     "rss:anthropic:claude-discovers-a-novel-enzyme-system-with-cr": {
       "aa_model_id": null,
@@ -1902,6 +1928,19 @@
       "shipped_at": "2026-10-07T02:34:01.640006+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/"
+    },
+    "rss:gemma:embeddinggemma-for-biomedicine": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "gemma",
+      "name": "EmbeddingGemma for Biomedicine",
+      "open_closed": "open",
+      "shipped_at": "2026-12-18T01:52:56.930040+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     "rss:glm:glm-5-3-on-amazon-bedrock": {
       "aa_model_id": null,
@@ -3232,7 +3271,7 @@
   },
   "posts_today": {
     "count": 3,
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -4033,6 +4072,9 @@
     "rss:google:gemini-decision-2",
     "rss:anthropic:advancing-the-model-hardware-standard-with-arm",
     "rss:google:gemini-titanium",
-    "rss:google:gemini-live-1-and-gemini-live-duplex-1"
+    "rss:google:gemini-live-1-and-gemini-live-duplex-1",
+    "rss:anthropic:claude-conjectures",
+    "rss:gemma:embeddinggemma-for-biomedicine",
+    "rss:amazon:where-to-split-large-models-across-gpu-nodes-part-1-training"
   ]
 }
