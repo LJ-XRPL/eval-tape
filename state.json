@@ -1955,6 +1955,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-3-on-amazon-bedrock/"
     },
+    "rss:glm:glm-5-4-on-amazon-bedrock": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "glm",
+      "name": "GLM 5.4 on Amazon Bedrock",
+      "open_closed": "open",
+      "shipped_at": "2026-12-19T01:51:00.242457+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+    },
     "rss:google:alphaproof-code": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -2227,6 +2240,19 @@
       "shipped_at": "2026-11-12T02:37:52.463709+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/"
+    },
+    "rss:google:gemini-helium": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "google",
+      "name": "Gemini Helium",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-19T01:50:57.598560+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://deepmind.google/blog/introducing-gemini-helium/"
     },
     "rss:google:gemini-holiday-trends": {
       "aa_model_id": null,
@@ -2734,6 +2760,19 @@
       "shipped_at": "2026-09-29T20:06:19.330388+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://openai.com/index/introducing-dots"
+    },
+    "rss:openai:from-better-models-to-faster-inference-with-etched": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "openai",
+      "name": "From better models to faster inference with Etched",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-19T01:50:55.379832+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://openai.com/index/faster-inference-with-etched"
     },
     "rss:openai:gpt-5-6-luna": {
       "aa_model_id": null,
@@ -3271,7 +3310,7 @@
   },
   "posts_today": {
     "count": 3,
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -4075,6 +4114,9 @@
     "rss:google:gemini-live-1-and-gemini-live-duplex-1",
     "rss:anthropic:claude-conjectures",
     "rss:gemma:embeddinggemma-for-biomedicine",
-    "rss:amazon:where-to-split-large-models-across-gpu-nodes-part-1-training"
+    "rss:amazon:where-to-split-large-models-across-gpu-nodes-part-1-training",
+    "rss:openai:from-better-models-to-faster-inference-with-etched",
+    "rss:google:gemini-helium",
+    "rss:glm:glm-5-4-on-amazon-bedrock"
   ]
 }
