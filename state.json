@@ -1162,6 +1162,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/"
     },
+    "rss:amazon:from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-op": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "From baseline to best model: Customizing and hosting models with SageMaker AI op",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-20T02:55:20.901984+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/"
+    },
     "rss:amazon:govern-models-with-mlflow-and-amazon-sagemaker-ai-model-registry-sync-part-1": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -1604,6 +1617,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/announcing-soci-indexed-images-for-faster-sagemaker-ai-jobs/"
     },
+    "rss:amazon:support-for-new-effects-with-amazon-bedrock-guardrails-in-ama": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "support for new effects with Amazon Bedrock Guardrails in Ama",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-20T02:55:23.806814+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/"
+    },
     "rss:amazon:the-amazon-bedrock-trusted-access-api": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -1707,6 +1733,19 @@
       "shipped_at": "2026-12-18T01:52:59.299627+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"
+    },
+    "rss:amazon:where-to-split-large-models-across-gpu-nodes-part-2-inference": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "Where to split large models across GPU nodes, Part 2: Inference",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-20T02:55:17.987137+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/"
     },
     "rss:anthropic:advancing-the-model-hardware-standard-with-arm": {
       "aa_model_id": null,
@@ -3310,7 +3349,7 @@
   },
   "posts_today": {
     "count": 3,
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -4117,6 +4156,9 @@
     "rss:amazon:where-to-split-large-models-across-gpu-nodes-part-1-training",
     "rss:openai:from-better-models-to-faster-inference-with-etched",
     "rss:google:gemini-helium",
-    "rss:glm:glm-5-4-on-amazon-bedrock"
+    "rss:glm:glm-5-4-on-amazon-bedrock",
+    "rss:amazon:where-to-split-large-models-across-gpu-nodes-part-2-inference",
+    "rss:amazon:from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-op",
+    "rss:amazon:support-for-new-effects-with-amazon-bedrock-guardrails-in-ama"
   ]
 }
