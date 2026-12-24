@@ -1045,6 +1045,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/claude-opus-5-5-is-now-available-on-aws/"
     },
+    "rss:amazon:claude-opus-5-6-and-claude-sonnet-5-6-on-aws": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-24T00:35:26.050797+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+    },
     "rss:amazon:claude-platform-on-aws": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -1135,6 +1148,19 @@
       "shipped_at": "2026-09-18T16:50:37.148664+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/deploy-hugging-face-models-on-amazon-sagemaker-ai-with-coding-agents/"
+    },
+    "rss:amazon:efav5": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "EFAv5",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-24T00:35:29.279663+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
     },
     "rss:amazon:enhanced-infrastructure-observability-in-amazon-sagemaker-hyp": {
       "aa_model_id": null,
@@ -1395,6 +1421,19 @@
       "shipped_at": "2026-11-21T02:56:32.469378+00:00",
       "shipped_tweet_id": null,
       "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/"
+    },
+    "rss:amazon:migrating-evaluators-to-agentcore-skill": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "amazon",
+      "name": "migrating-evaluators-to-agentcore skill",
+      "open_closed": "closed",
+      "shipped_at": "2026-12-24T00:35:22.793018+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/"
     },
     "rss:amazon:migrating-multi-model-ai-agents-to-amazon-bedrock-agentcore-runtime": {
       "aa_model_id": null,
@@ -3466,7 +3505,7 @@
   },
   "posts_today": {
     "count": 3,
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -4285,6 +4324,9 @@
     "rss:anthropic:claude-opus-5-6-and-claude-sonnet-5-6",
     "rss:openai:gpt-6-3-astra",
     "rss:openai:gpt-6-3",
-    "rss:amazon:nova-for-abap-and-proprietary-enterprise-cod"
+    "rss:amazon:nova-for-abap-and-proprietary-enterprise-cod",
+    "rss:amazon:migrating-evaluators-to-agentcore-skill",
+    "rss:amazon:claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+    "rss:amazon:efav5"
   ]
 }
