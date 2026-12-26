@@ -70,6 +70,19 @@
       "shipped_tweet_id": null,
       "source_url": "https://huggingface.co/google/embeddinggemma-2"
     },
+    "hf:google/embeddinggemma-biomed": {
+      "aa_model_id": null,
+      "aa_rank": null,
+      "aa_score": null,
+      "evals_posted_at": null,
+      "evals_tweet_id": null,
+      "lab": "gemma",
+      "name": "embeddinggemma biomed",
+      "open_closed": "open",
+      "shipped_at": "2026-12-26T03:53:55.622781+00:00",
+      "shipped_tweet_id": null,
+      "source_url": "https://huggingface.co/google/embeddinggemma-biomed"
+    },
     "hf:google/glr-v4": {
       "aa_model_id": null,
       "aa_rank": null,
@@ -3543,8 +3556,8 @@
     }
   },
   "posts_today": {
-    "count": 3,
-    "date": "2026-12-25"
+    "count": 1,
+    "date": "2026-12-26"
   },
   "seeded": true,
   "seeded_at": "2026-08-13T05:28:11.838876+00:00",
@@ -4369,6 +4382,7 @@
     "rss:amazon:efav5",
     "rss:amazon:open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
     "hf:google/gnm-expression-mapper-v4",
-    "hf:google/gnm-v4"
+    "hf:google/gnm-v4",
+    "hf:google/embeddinggemma-biomed"
   ]
 }
